@@ -18,6 +18,12 @@ Eight 8-bit inputs, a 3-bit select and an 8-bit output (75 pins). Slow corner (0
 
 Full write-up: [8x8_Multiplexer_Genus_Synthesis_Report.pdf](8x8_Multiplexer_Genus_Synthesis_Report.pdf)
 
+## Physical Layout (Cadence Innovus 21.15)
+
+Routed layout with VDD/VSS power rings.
+
+![8x8 multiplexer layout in Cadence Innovus](8x8_mux_innovus_layout.jpg)
+
 ## Design Flow & Tools
 
 - **Schematic & Layout:** Cadence tools (semi-custom design flow from schematic to physical layout and GDSII)
